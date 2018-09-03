@@ -1,1 +1,1 @@
-The Pgpmime library is a project by [Out of Bounds](https://www.github.com/outofboundstech)' [451 Labs](https://github.com/orgs/outofboundstech/projects/1). It is current in the inception phase.
+The Pgpmime library is a project by [Out of Bounds](https://www.github.com/outofboundstech)' [451 Labs](https://github.com/orgs/outofboundstech/projects/1). It is currently in the inception phase.
