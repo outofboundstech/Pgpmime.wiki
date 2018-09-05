@@ -20,7 +20,10 @@ module type Pgpmime = {
 
   let yield : (job) => string;
 
-  /* Based on ReadableStream, see https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream/ReadableStream. This utilizes OpenPGPjs' new stream based cryptography API. I might defer this to v2 */
+  /* Based on ReadableStream, see https://developer.mozilla.org/en-US/docs/Web/API/ReadableStream/ReadableStream.
+     This utilizes OpenPGPjs' new stream based cryptography API.
+     I might defer this to v2.
+  */
   type stream;
   let process : (job) => stream;
 }
