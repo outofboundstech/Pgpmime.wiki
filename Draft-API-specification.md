@@ -9,7 +9,7 @@ module type Pgpmime = {
     | fileref
     | string
 
-  let create : ( list(key), optimize, separator ) => job;
+  let create : ( list(key), ~optimize ) => job;
   let addKeys : (job, list(key) ) => job;
   let enqueue : (job, list(file) ) => job;
 
